@@ -7,27 +7,21 @@
         <field name="inherit_id" ref="sale.view_order_form"/>
         <field name="arch" type="xml">
 
-            <!-- Add fields to main form -->
-        <!--
-            <xpath expr="//sheet/group" position="inside">
-                <group string="Product and Dimensions">
-                    <field name="product_tmpl_id" readonly="1"/>
-                    <field name="x_length" readonly="1"/>
-                    <field name="x_width" readonly="1"/>
-                    <field name="x_thickness" readonly="1"/>
-                </group>
-            </xpath>
-        -->
-
             <!-- ✅ Add fields inside Order Lines tree -->
             <xpath expr="//field[@name='order_line']/list/field[@name='product_template_id']" position="after">
-                <field name="x_length" readonly="1"/>
-                <field name="x_width" readonly="1"/>
-                <field name="x_thickness" readonly="1"/>
+                <field name="x_length"/>
+                <field name="x_width"/>
+                <field name="x_thickness"/>
             </xpath>
 
-            <xpath expr="//field[@name='order_line']/list/control/create[@name='add_product_control']" position="attributes">
-                <attribute name="invisible">False</attribute>
+            <!-- ✅ Insert AFTER notebook -->
+            <xpath expr="//sheet/notebook" position="after">
+                <div class="mt-3">
+                    <button name="send_jwn_quotation"
+                            type="object"
+                            string="Send PDF Quotation"
+                            class="btn btn-primary"/>
+                </div>
             </xpath>
 
         </field>

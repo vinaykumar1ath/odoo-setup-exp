@@ -1,12 +1,11 @@
 {
-    'name': 'Custom Dimension Fields',
-    'version': '1.0.8',
+    'name': 'JAIN WIRE NETTING STORES customizations',
+    'version': '1.0.10',
     'depends': ['crm', 'sale'],
     'author': 'Vinay',
-    'category': 'JWC addon',
-    'description': 'Adds dimension fields to CRM Lead and Sale Order',
+    'category': 'JWNS',
+    'description': 'Adds customizations related to JWNS',
     'data': [
-        'views/crm_lead_views.xml',
         'views/sale_order_views.xml',
         'views/product_template_views.xml',
     ],
