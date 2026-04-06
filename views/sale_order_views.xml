@@ -14,16 +14,6 @@
                 <field name="x_thickness"/>
             </xpath>
 
-            <!-- ✅ Insert AFTER notebook -->
-            <xpath expr="//sheet/notebook" position="after">
-                <div class="mt-3">
-                    <button name="send_jwn_quotation"
-                            type="object"
-                            string="Send PDF Quotation"
-                            class="btn btn-primary"/>
-                </div>
-            </xpath>
-
         </field>
     </record>
 
