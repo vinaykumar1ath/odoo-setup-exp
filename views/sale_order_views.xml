@@ -9,9 +9,7 @@
 
             <!-- ✅ Add fields inside Order Lines tree -->
             <xpath expr="//field[@name='order_line']/list/field[@name='product_template_id']" position="after">
-                <field name="x_length"/>
-                <field name="x_width"/>
-                <field name="x_thickness"/>
+                <field name="x_dimensions"/>
             </xpath>
 
         </field>

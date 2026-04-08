@@ -1,14 +1,22 @@
 {
     'name': 'JAIN WIRE NETTING STORES customizations',
     'version': '1.0.10',
-    'depends': ['crm', 'sale'],
+    'depends': ['crm', 'sale', 'account'],
     'author': 'Vinay',
     'category': 'JWNS',
     'description': 'Adds customizations related to JWNS',
+    'installable': True,
+    'application': False,
+    'post_init_hook': 'jwns_post_init_hook',
     'data': [
         'views/sale_order_views.xml',
         'views/product_template_views.xml',
+        'data/quotation_template.xml',
+        'data/jwns_quotation.xml',
     ],
-    'installable': True,
-    'application': False,
+    'assets': {
+        'web.assets_common': [
+            'jwns/assets/jwns_quotation.pdf',
+        ],
+    },
 }

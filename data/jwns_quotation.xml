@@ -1,0 +1,14 @@
+<odoo>
+    <data>
+        <record id="jwns.jwns_quotation_pdf" model="quotation.document">
+            <field name="name">JWNS Quotation</field>
+            <field name="document_type">header</field>
+
+            <!-- Attach PDF file -->
+            <field name="datas" type="base64" file="jwns/assets/jwns_quotation.pdf"/>
+
+            <!-- Link to quotation template -->
+            <field name="quotation_template_ids" eval="[(4, ref('jwns.jwns_sale_order_template'))]"/>
+        </record>
+    </data>
+</odoo>
