@@ -15,6 +15,7 @@
         'data/sales_journal.xml',
         'data/quotation_template.xml',
         'data/jwns_quotation.xml',
+        'data/sale_order_sequence.xml',
     ],
     'assets': {
         'web.assets_common': [

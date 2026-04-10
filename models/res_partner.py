@@ -10,4 +10,11 @@ class ResPartner(models.Model):
 
     def _compute_full_address(self):
         for partner in self:
-            partner.full_address = partner._display_address()
+            parts = [
+                partner.street,
+                partner.street2,
+                f"{partner.city or ''} {partner.zip or ''}".strip(),
+                partner.state_id.name if partner.state_id else '',
+                partner.country_id.name if partner.country_id else '',
+            ]
+            partner.full_address = "\n".join(filter(None, parts))
