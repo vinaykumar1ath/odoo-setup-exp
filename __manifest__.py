@@ -2,7 +2,7 @@
     'name': 'JAIN WIRE NETTING STORES customizations',
     'version': '1.1.0',
     'license': 'Other proprietary',
-    'depends': ['crm', 'sale_management', 'account'],
+    'depends': ['crm', 'sale_management', 'account', 'sale_pdf_quote_builder'],
     'author': 'Vinay',
     'category': 'JWNS',
     'description': 'Adds customizations related to JWNS',
@@ -12,6 +12,7 @@
     'data': [
         'views/sale_order_views.xml',
         'views/product_template_views.xml',
+        'data/sales_journal.xml',
         'data/quotation_template.xml',
         'data/jwns_quotation.xml',
     ],

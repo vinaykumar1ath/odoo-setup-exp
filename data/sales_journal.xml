@@ -1,0 +1,9 @@
+<odoo>
+    <record id="jwns.sales_journal" model="account.journal">
+        <field name="name">JWNS Sales Journal</field>
+        <field name="type">sale</field>
+        <field name="code">JWNS_INV1</field>
+        <field name="refund_sequence" eval="True"/>
+        <field name="debit_sequence" eval="False"/>
+    </record>
+</odoo>

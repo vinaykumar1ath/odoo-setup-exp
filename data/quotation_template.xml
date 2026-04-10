@@ -1,6 +1,6 @@
 <odoo>
     <record id="jwns.jwns_sale_order_template" model="sale.order.template">
-        <field name="name">jwns</field>
+        <field name="name">JWNS Quotation Template</field>
         <field name="note">JWNS quotation template</field>
         <field name="number_of_days">30</field>
 
@@ -8,6 +8,6 @@
         <field name="mail_template_id" ref="sale.email_template_edi_sale"/>
 
         <!-- Invoicing journal = Sales Journal -->
-        <field name="journal_id" ref="account.1_sale"/>
+        <field name="journal_id" ref="jwns.sales_journal"/>
     </record>
 </odoo>

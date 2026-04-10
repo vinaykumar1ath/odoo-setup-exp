@@ -1,7 +1,7 @@
 <odoo>
     <data>
         <record id="jwns.jwns_quotation_pdf" model="quotation.document">
-            <field name="name">JWNS Quotation</field>
+            <field name="name">JWNS Quotation PDF</field>
             <field name="document_type">header</field>
 
             <!-- Attach PDF file -->
