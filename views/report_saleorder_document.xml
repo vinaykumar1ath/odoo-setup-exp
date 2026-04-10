@@ -1,0 +1,11 @@
+<odoo>
+  <template id="jwns.remove_saleorder_document"
+            inherit_id="sale.report_saleorder_document">
+
+    <!-- Kill the entire template output -->
+    <xpath expr="//t[@t-call='web.external_layout']" position="replace">
+      <!-- empty -->
+    </xpath>
+
+  </template>
+</odoo>
