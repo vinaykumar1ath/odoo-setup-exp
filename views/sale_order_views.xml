@@ -1,15 +1,31 @@
 <odoo>
 
     <!-- Main Sale Order Form -->
-    <record id="view_sale_order_form_inherit_dimensions" model="ir.ui.view">
-        <field name="name">sale.order.form.dimensions</field>
+    <record id="jwns.sale_order_form_update" model="ir.ui.view">
+        <field name="name">Sale Order form with Price Finalisation checkbox</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+
+            <!-- ✅ Add checkbox inside Order -->
+            <xpath expr="//group[@name='order_details']" position="inside">
+                <field name="jwns_lock_price"/>
+            </xpath>
+
+        </field>
+    </record>
+
+    <!-- Sale Order Line Form -->
+    <record id="jwns.sale_order_line_form_update" model="ir.ui.view">
+        <field name="name">Sale Order Line form with Dimensions and Variety</field>
         <field name="model">sale.order</field>
         <field name="inherit_id" ref="sale.view_order_form"/>
         <field name="arch" type="xml">
 
             <!-- ✅ Add fields inside Order Lines tree -->
             <xpath expr="//field[@name='order_line']/list/field[@name='product_template_id']" position="after">
-                <field name="x_dimensions"/>
+                <field name="jwns_variety"/>
+                <field name="jwns_dimensions"/>
             </xpath>
 
         </field>
