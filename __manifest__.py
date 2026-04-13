@@ -1,8 +1,8 @@
 {
     'name': 'JAIN WIRE NETTING STORES customizations',
-    'version': '1.1.0',
+    'version': '1.1.1',
     'license': 'Other proprietary',
-    'depends': ['crm', 'sale_management', 'account', 'sale_pdf_quote_builder'],
+    'depends': ['crm', 'sale_management', 'account', 'sale_pdf_quote_builder', 'base_automation', 'mail_gateway_whatsapp'],
     'author': 'Vinay',
     'category': 'JWNS',
     'description': 'Adds customizations related to JWNS',
