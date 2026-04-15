@@ -1,0 +1,27 @@
+<odoo>
+
+    <!-- Main Sale Order Form -->
+    <record id="jwns.sale_order_form_print_jwns_quotation_withimage" model="ir.ui.view">
+        <field name="name">Sale Order form Print JWNS Quotation with Image</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+
+            <!-- ✅ Add print JWNS quotation button inside Order -->
+            <xpath expr="//group[@name='order_details']" position="inside">
+                <button name="action_print_jwns_quotation_withimage"
+                    type="object"
+                    string="Print JWNS Quotation PDF with Image"
+                    class="btn-primary"/>
+            </xpath>
+
+            <!-- ✅ Add Image 1 and Image 2 fields inside the sale order line list -->
+            <xpath expr="//field[@name='order_line']/list/field[@name='jwns_dimensions']" position="after">
+                <field name="jwns_image_one"/>
+                <field name="jwns_image_two"/>
+            </xpath>
+
+        </field>
+    </record>
+
+</odoo>

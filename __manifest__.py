@@ -16,10 +16,15 @@
         'data/quotation_template.xml',
         'data/jwns_quotation.xml',
         'data/sale_order_sequence.xml',
+        'jwns_quotation_withimage/sale_order_views.xml',
     ],
     'assets': {
         'web.assets_common': [
             'jwns/assets/jwns_quotation.pdf',
+            'jwns/assets/jwns_quotation_withimage.pdf',
         ],
     },
+    'external_dependencies': {
+        'python': ['pypdf', 'pikepdf', 'reportlab'],
+    }
 }
