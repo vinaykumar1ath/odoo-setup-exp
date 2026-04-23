@@ -8,7 +8,7 @@
         <field name="arch" type="xml">
 
             <!-- ✅ Add print JWNS quotation button inside Order -->
-            <xpath expr="//group[@name='order_details']" position="inside">
+            <xpath expr="//group[@name='jwns_options']" position="inside">
                 <button name="action_print_jwns_quotation_withimage"
                     type="object"
                     string="Print JWNS Quotation PDF with Image"

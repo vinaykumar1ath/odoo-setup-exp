@@ -8,8 +8,10 @@
         <field name="arch" type="xml">
 
             <!-- ✅ Add checkbox inside Order -->
-            <xpath expr="//group[@name='order_details']" position="inside">
-                <field name="jwns_lock_price"/>
+            <xpath expr="//group[@name='sale_header']" position="inside">
+                <group name="jwns_options" string="options">
+                    <field name="jwns_lock_price"/>
+                </group>
             </xpath>
 
         </field>

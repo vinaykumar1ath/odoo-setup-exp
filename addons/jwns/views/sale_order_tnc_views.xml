@@ -1,0 +1,27 @@
+<odoo>
+
+    <!-- T&C Sale Order Form -->
+    <record id="jwns.sale_order_form_tnc__update" model="ir.ui.view">
+        <field name="name">Sale Order JWNS Quotation PDF TnC fields group</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+
+            <!-- ✅ Add group inside sale details page -->
+            <xpath expr="//group[@name='jwns_options']" position="inside">
+                <field name="jwns_notes"/>
+            </xpath>
+            <xpath expr="//group[@name='sale_header']" position="inside">
+                <group name="jwns_tnc" string="Terms and Conditions">
+                    <field name="jwns_tnc_prices"/>
+                    <field name="jwns_tnc_tax"/>
+                    <field name="jwns_tnc_delivery"/>
+                    <field name="validity_date"/>
+                    <field name="jwns_tnc_payment"/>
+                </group>
+            </xpath>
+
+        </field>
+    </record>
+
+</odoo>

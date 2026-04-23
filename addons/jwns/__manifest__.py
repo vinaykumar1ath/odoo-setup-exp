@@ -12,6 +12,7 @@
     'data': [
         'views/sale_order_views.xml',
         'views/product_template_views.xml',
+        'views/sale_order_tnc_views.xml',
         'data/sales_journal.xml',
         'data/quotation_template.xml',
         'data/jwns_quotation.xml',
