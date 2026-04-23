@@ -1,0 +1,22 @@
+<odoo>
+    <record id="jwns.sale_order_editable_name" model="ir.ui.view">
+        <field name="name">Editable Quotation Name</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <!-- Make the Sale Order OR Quotation name field editable -->
+            <xpath expr="//sheet/div[@class='oe_title']/h1/field[@name='name']" position="replace">
+                <field name="name"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="sale.action_report_saleorder" model="ir.actions.report">
+        <field name="print_report_name">'%s - Quotation' % object.name</field>
+    </record>
+
+    <record id="sale_pdf_quote_builder.action_report_saleorder_raw" model="ir.actions.report">
+        <field name="print_report_name">'%s - Quotation - Raw' % object.name</field>
+    </record>
+
+</odoo>

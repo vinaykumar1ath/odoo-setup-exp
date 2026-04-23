@@ -37,6 +37,6 @@ class SaleOrderJWNSquotationWithImage(http.Controller):
             pdf_bytes,
             headers=[
                 ('Content-Type', 'application/pdf'),
-                ('Content-Disposition', f'attachment; filename="JWNS_Quotation_withImage_{order.name}.pdf"')
+                ('Content-Disposition', f'attachment; filename="{order.name} - JWNS_Quotation - Image.pdf"')
             ]
         )

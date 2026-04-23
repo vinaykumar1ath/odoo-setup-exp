@@ -10,6 +10,7 @@
     'application': False,
     'post_init_hook': 'jwns_post_init_hook',
     'data': [
+        'views/sale_order_editable_name.xml',
         'views/sale_order_views.xml',
         'views/product_template_views.xml',
         'views/sale_order_tnc_views.xml',

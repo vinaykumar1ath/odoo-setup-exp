@@ -4,8 +4,8 @@
         <record id="jwns.sale_order_sequence" model="ir.sequence">
             <field name="name">JWNS Sales Order Sequence</field>
             <field name="code">sale.order</field>
-            <field name="prefix">JWNS/SSC/%(year)s/</field>
-            <field name="padding">5</field>
+            <field name="prefix">%(day)s%(month)s%(y)s/</field>
+            <field name="padding">3</field>
             <field name="number_next">1</field>
         </record>
 
