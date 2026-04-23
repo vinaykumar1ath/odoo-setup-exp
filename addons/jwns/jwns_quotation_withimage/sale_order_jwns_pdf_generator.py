@@ -11,7 +11,7 @@ image_position_data = {
     "width":71,
     "orientation": 'horizontal',
     "x_positions": [76,152,238,314], # +10 gap for 2nd product images
-    "y_positions": [281],
+    "y_positions": [320],
 }
 
 class SaleOrderPDFGenerator(models.AbstractModel):
@@ -57,7 +57,7 @@ class SaleOrderPDFGenerator(models.AbstractModel):
 
     def _build_single_pdf(self, order):
 
-        reader = PdfReader('/mnt/extra-addons/jwns/assets/jwns_quotation_withimage.pdf')
+        reader = PdfReader('/mnt/extra-addons/jwns/assets/jwns_quotation.pdf')
         writer = PdfWriter()
         writer.append(reader)
 
@@ -81,17 +81,51 @@ class SaleOrderPDFGenerator(models.AbstractModel):
                 "third_order_line_id__price_unit": order.third_order_line_id.price_unit or '',
                 "third_order_line_id__product_uom_qty": order.third_order_line_id.product_uom_qty or '',	
                 "validity_date": order.validity_date or '',
+                "amount_untaxed": order.amount_untaxed or '',
+                "amount_tax": order.amount_tax or '',
+                "amount_total": order.amount_total or '',
+                "jwns_notes": order.jwns_notes or '',
+                "jwns_tnc_prices": order.jwns_tnc_prices or '',
+                "jwns_tnc_delivery": order.jwns_tnc_delivery or '',
+                "jwns_tnc_payment": order.jwns_tnc_payment or '',
+                "jwns_tnc_tax": order.jwns_tnc_tax or '',
             }
         )
 
-        # 🔥 Remove form fields (flatten)
+#        # 🔥 Remove form fields (flatten)
+#        for page in writer.pages:
+#            if "/Annots" in page:
+#                for annot in page["/Annots"]:
+#                    obj = annot.get_object()
+#                    obj.update({
+#                        NameObject("/Ff"): NumberObject(1)  # ReadOnly flag
+#                    })
+
         for page in writer.pages:
             if "/Annots" in page:
                 for annot in page["/Annots"]:
                     obj = annot.get_object()
-                    obj.update({
-                        NameObject("/Ff"): NumberObject(1)  # ReadOnly flag
-                    })
+
+                    field_name = obj.get("/T")
+
+                    # Only apply to long text fields
+                    if field_name in [
+                        "jwns_notes",
+                        "jwns_tnc_prices",
+                        "jwns_tnc_delivery",
+                        "jwns_tnc_payment",
+                        "jwns_tnc_tax",
+                        "partner_id__full_address",
+                    ]:
+                        # Multiline flag = 4096
+                        # ReadOnly flag = 1
+                        obj.update({
+                            NameObject("/Ff"): NumberObject(4096 | 1)
+                        })
+                    else:
+                        obj.update({
+                            NameObject("/Ff"): NumberObject(1)
+                        })
 
         # Create overlay for images
         packet = BytesIO()
