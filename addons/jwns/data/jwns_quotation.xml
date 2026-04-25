@@ -9,6 +9,27 @@
 
             <!-- Link to quotation template -->
             <field name="quotation_template_ids" eval="[(4, ref('jwns.jwns_sale_order_template'))]"/>
+            <field name="form_field_ids" eval="[
+                (4, ref('jwns.jwns_quotation_pdf_field_1')),
+                (4, ref('jwns.jwns_quotation_pdf_field_2')),
+                (4, ref('jwns.jwns_quotation_pdf_field_3')),
+                (4, ref('jwns.jwns_quotation_pdf_field_4')),
+                (4, ref('jwns.jwns_quotation_pdf_field_6')),
+                (4, ref('jwns.jwns_quotation_pdf_field_7')),
+                (4, ref('jwns.jwns_quotation_pdf_field_9')),
+                (4, ref('jwns.jwns_quotation_pdf_field_10')),
+                (4, ref('jwns.jwns_quotation_pdf_field_11')),
+                (4, ref('jwns.jwns_quotation_pdf_field_12')),
+                (4, ref('jwns.jwns_quotation_pdf_field_13')),
+                (4, ref('jwns.jwns_quotation_pdf_field_14')),
+                (4, ref('jwns.jwns_quotation_pdf_field_15')),
+                (4, ref('jwns.jwns_quotation_pdf_field_18')),
+                (4, ref('jwns.jwns_quotation_pdf_field_20')),
+                (4, ref('jwns.jwns_quotation_pdf_field_21')),
+                (4, ref('jwns.jwns_quotation_pdf_field_22')),
+                (4, ref('jwns.jwns_quotation_pdf_field_23')),
+                (4, ref('jwns.jwns_quotation_pdf_field_24')),
+            ]"/>
         </record>
     </data>
 </odoo>

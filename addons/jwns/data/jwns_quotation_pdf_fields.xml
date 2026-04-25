@@ -1,0 +1,174 @@
+<odoo>
+    <data>
+
+        <record id="jwns.jwns_quotation_pdf_field_1" model="sale.pdf.form.field">
+            <field name="name">create_date</field>
+            <field name="path">create_date</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_2" model="sale.pdf.form.field">
+            <field name="name">first_order_line_id__jwns_full_product_name</field>
+            <field name="path">first_order_line_id.jwns_full_product_name</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_3" model="sale.pdf.form.field">
+            <field name="name">first_order_line_id__price_unit</field>
+            <field name="path">first_order_line_id.price_unit</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_4" model="sale.pdf.form.field">
+            <field name="name">first_order_line_id__product_uom_qty</field>
+            <field name="path">first_order_line_id.product_uom_qty</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    </data>
+    <!-- 
+
+        <record id="jwns.jwns_quotation_pdf_field_5" model="sale.pdf.form.field">
+            <field name="name">name</field>
+            <field name="path">name</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    -->
+    <data>
+
+        <record id="jwns.jwns_quotation_pdf_field_6" model="sale.pdf.form.field">
+            <field name="name">partner_id__email</field>
+            <field name="path">partner_id.email</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_7" model="sale.pdf.form.field">
+            <field name="name">partner_id__full_address</field>
+            <field name="path">partner_id.full_address</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    </data>
+    <!-- 
+
+        <record id="jwns.jwns_quotation_pdf_field_8" model="sale.pdf.form.field">
+            <field name="name">partner_id__name</field>
+            <field name="path">partner_id.name</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    -->
+    <data>
+
+
+        <record id="jwns.jwns_quotation_pdf_field_9" model="sale.pdf.form.field">
+            <field name="name">partner_id__phone</field>
+            <field name="path">partner_id.phone</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_10" model="sale.pdf.form.field">
+            <field name="name">second_order_line_id__jwns_full_product_name</field>
+            <field name="path">second_order_line_id.jwns_full_product_name</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_11" model="sale.pdf.form.field">
+            <field name="name">second_order_line_id__price_unit</field>
+            <field name="path">second_order_line_id.price_unit</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_12" model="sale.pdf.form.field">
+            <field name="name">second_order_line_id__product_uom_qty</field>
+            <field name="path">second_order_line_id.product_uom_qty</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_13" model="sale.pdf.form.field">
+            <field name="name">third_order_line_id__jwns_full_product_name</field>
+            <field name="path">third_order_line_id.jwns_full_product_name</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_14" model="sale.pdf.form.field">
+            <field name="name">third_order_line_id__price_unit</field>
+            <field name="path">third_order_line_id.price_unit</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_15" model="sale.pdf.form.field">
+            <field name="name">third_order_line_id__product_uom_qty</field>
+            <field name="path">third_order_line_id.product_uom_qty</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    </data>
+    <!-- 
+
+        <record id="jwns.jwns_quotation_pdf_field_16" model="sale.pdf.form.field">
+            <field name="name">validity_date</field>
+            <field name="path">validity_date</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_17" model="sale.pdf.form.field">
+            <field name="name">amount_untaxed</field>
+            <field name="path">amount_untaxed</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    -->
+    <data>
+
+        <record id="jwns.jwns_quotation_pdf_field_18" model="sale.pdf.form.field">
+            <field name="name">amount_tax</field>
+            <field name="path">amount_tax</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    </data>
+    <!-- 
+
+        <record id="jwns.jwns_quotation_pdf_field_19" model="sale.pdf.form.field">
+            <field name="name">amount_total</field>
+            <field name="path">amount_total</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    -->
+    <data>
+
+        <record id="jwns.jwns_quotation_pdf_field_20" model="sale.pdf.form.field">
+            <field name="name">jwns_notes</field>
+            <field name="path">jwns_notes</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_21" model="sale.pdf.form.field">
+            <field name="name">jwns_tnc_prices</field>
+            <field name="path">jwns_tnc_prices</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_22" model="sale.pdf.form.field">
+            <field name="name">jwns_tnc_delivery</field>
+            <field name="path">jwns_tnc_delivery</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_23" model="sale.pdf.form.field">
+            <field name="name">jwns_tnc_payment</field>
+            <field name="path">jwns_tnc_payment</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+        <record id="jwns.jwns_quotation_pdf_field_24" model="sale.pdf.form.field">
+            <field name="name">jwns_tnc_tax</field>
+            <field name="path">jwns_tnc_tax</field>
+            <field name="document_type">quotation_document</field>
+        </record>
+
+    </data>
+</odoo>

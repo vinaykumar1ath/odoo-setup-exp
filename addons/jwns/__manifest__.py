@@ -16,6 +16,7 @@
         'views/sale_order_tnc_views.xml',
         'data/sales_journal.xml',
         'data/quotation_template.xml',
+        'data/jwns_quotation_pdf_fields.xml',
         'data/jwns_quotation.xml',
         'data/sale_order_sequence.xml',
         'jwns_quotation_withimage/sale_order_views.xml',
