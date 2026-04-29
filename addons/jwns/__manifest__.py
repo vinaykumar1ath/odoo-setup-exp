@@ -1,11 +1,11 @@
 {
-    'name': 'JAIN WIRE NETTING STORES',
+    'name': 'NAME',
     'version': '0.2.14',
     'license': 'Other proprietary',
     'depends': ['crm', 'sale_management', 'account', 'sale_pdf_quote_builder'],
     'author': 'vincrm',
     'category': 'JWNS',
-    'description': 'Odoo addon for JAIN WIRE NETTING STORES, extending capabilities in product description, creating sale order,  quotation templating and adding crm capabilities',
+    'description': 'DESCRITION',
     'installable': True,
     'application': False,
     'post_init_hook': 'jwns_post_init_hook',
