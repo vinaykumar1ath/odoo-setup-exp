@@ -1,0 +1,19 @@
+services:
+  tailscale-ssh:
+    image: tailscale/tailscale:ssh
+    stdin_open: true
+    tty: true
+    environment:
+      TS_AUTHKEY: tskey-auth-kLJ4giwD5x11CNTRL-zqNpVRCayrRZJZ6F2hvAsR4g1aKhFsi7X
+      TS_SOCKET: /run/tailscale/tailscaled.sock
+    volumes:
+      - ./state:/var/lib/tailscale
+    command: >
+      sh -c "
+      mkdir -p /run/tailscale &&
+      tailscaled --socket=/run/tailscale/tailscaled.sock --statedir=/var/lib/tailscale --tun=userspace-networking &
+      sleep 3 &&
+      echo 'nameserver 100.100.100.100' > /etc/resolv.conf && echo 'search tail12447f.ts.net' >> /etc/resolv.conf &&
+      tailscale up --accept-dns=true --authkey=$$TS_AUTHKEY &&
+      sh
+      "

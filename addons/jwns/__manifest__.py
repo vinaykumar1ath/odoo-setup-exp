@@ -1,11 +1,11 @@
 {
-    'name': 'JAIN WIRE NETTING STORES customizations',
-    'version': '1.1.1',
+    'name': 'JAIN WIRE NETTING STORES',
+    'version': '0.2.14',
     'license': 'Other proprietary',
-    'depends': ['crm', 'sale_management', 'account', 'sale_pdf_quote_builder', 'base_automation', 'mail_gateway_whatsapp'],
-    'author': 'Vinay',
+    'depends': ['crm', 'sale_management', 'account', 'sale_pdf_quote_builder'],
+    'author': 'vincrm',
     'category': 'JWNS',
-    'description': 'Adds customizations related to JWNS',
+    'description': 'Odoo addon for JAIN WIRE NETTING STORES, extending capabilities in product description, creating sale order,  quotation templating and adding crm capabilities',
     'installable': True,
     'application': False,
     'post_init_hook': 'jwns_post_init_hook',
@@ -24,10 +24,9 @@
     'assets': {
         'web.assets_common': [
             'jwns/assets/jwns_quotation.pdf',
-            'jwns/assets/jwns_quotation_withimage.pdf',
         ],
     },
     'external_dependencies': {
-        'python': ['pypdf', 'pikepdf', 'reportlab'],
+        'python': ['pypdf', 'pikepdf'],
     }
 }
